@@ -5,7 +5,7 @@ Homebrew tap for [PorkyHUD](https://github.com/Mengjiehasaheart/PorkyHUD), a ter
 ## Install
 
 ```bash
-brew tap Dr-Matcha-Studio/porkyhud
+brew tap Mengjiehasaheart/porkyhud
 brew install porkyhud
 porkyhud
 ```
@@ -13,13 +13,13 @@ porkyhud
 One-command install:
 
 ```bash
-brew install Dr-Matcha-Studio/porkyhud/porkyhud
+brew install Mengjiehasaheart/porkyhud/porkyhud
 ```
 
 Development build:
 
 ```bash
-brew install --HEAD Dr-Matcha-Studio/porkyhud/porkyhud
+brew install --HEAD Mengjiehasaheart/porkyhud/porkyhud
 ```
 
 PorkyHUD runs with normal user permissions for most metrics. Advanced CPU/GPU power and residency counters use macOS-protected tooling and may ask for administrator access inside the app.
