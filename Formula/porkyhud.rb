@@ -3,8 +3,8 @@ class Porkyhud < Formula
 
   desc "Terminal-first Apple Silicon system HUD for macOS"
   homepage "https://github.com/Mengjiehasaheart/PorkyHUD"
-  url "https://github.com/Mengjiehasaheart/PorkyHUD/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "8ca3c0f82c43aa9aec31f1b555b64e37571eaf7a29f24136ecf703df4f6800d2"
+  url "https://github.com/Mengjiehasaheart/PorkyHUD/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "eec9060dca3cdc5e58bb24f72a58208905a5f6e87df5deb3cd3cf74ec3d8ba1e"
   license "MIT"
   head "https://github.com/Mengjiehasaheart/PorkyHUD.git", branch: "main"
 
@@ -20,7 +20,7 @@ class Porkyhud < Formula
   end
 
   test do
-    assert_match "PorkyHUD 0.1.0", shell_output("#{bin}/porkyhud --version")
+    assert_match "PorkyHUD 0.1.1", shell_output("#{bin}/porkyhud --version")
     assert_match "--snapshot", shell_output("#{bin}/porkyhud --help")
   end
 end
